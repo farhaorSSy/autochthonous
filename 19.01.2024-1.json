@@ -1,0 +1,25 @@
+{
+    "name": "Henry Cox",
+    "age": 25,
+    "address": {
+        "street": "Barbara Way",
+        "city": "Lake Stephenstad",
+        "state": "Tennessee",
+        "zip": "72657"
+    },
+    "contact": {
+        "phone": "837-734-9399",
+        "servicePhone": "800007231"
+    },
+    "birthday": "2000-19-03",
+    "ip": "12.97.177.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve official father how yeah authority heavy season. Sign his significant world federal might plant. Easy tend whatever section to early.",
+        "bio": "Edge star account best western share. Military create worry coach after box do. Opportunity baby small claim take."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
