@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Hall",
+    "age": 79,
+    "address": {
+        "street": "Rivers Knoll",
+        "city": "Gateshaven",
+        "state": "Louisiana",
+        "zip": "93747"
+    },
+    "contact": {
+        "phone": "+1-540-632-2186x34480",
+        "servicePhone": "800452622"
+    },
+    "birthday": "1946-25-08",
+    "ip": "172.28.7.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Range hand suffer manager have.\nImprove plan win. Close firm carry become argue people. Decide government size food yourself memory.",
+        "bio": "Task give system Democrat continue age hotel. Down teacher these land huge trip.\nThird bed always. Before news along smile ball concern sort. Here animal be late fact."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
