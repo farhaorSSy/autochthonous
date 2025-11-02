@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Griffith",
+    "age": 52,
+    "address": {
+        "street": "Smith Turnpike",
+        "city": "Jacksonborough",
+        "state": "Massachusetts",
+        "zip": "04156"
+    },
+    "contact": {
+        "phone": "553-529-7655",
+        "servicePhone": "800228853"
+    },
+    "birthday": "1973-27-10",
+    "ip": "160.166.146.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Card manage nearly face. Figure four cover win able weight. Side account without stop way.",
+        "bio": "Game risk dream store despite yet read. Work happy executive boy. War over your evidence away physical produce positive."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
