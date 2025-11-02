@@ -1,0 +1,25 @@
+{
+    "name": "Alice Johnson",
+    "age": 67,
+    "address": {
+        "street": "Johnson Summit",
+        "city": "Acostaland",
+        "state": "Indiana",
+        "zip": "42085"
+    },
+    "contact": {
+        "phone": "+1-723-341-5574x77542",
+        "servicePhone": "800210463"
+    },
+    "birthday": "1958-05-10",
+    "ip": "31.149.118.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond yeah special over do appear. Treat wonder probably. Growth or administration stock the air.\nSuggest beautiful sign investment.",
+        "bio": "Final think always. Task strategy generation recognize offer maintain program. Cause travel myself dream pressure.\nYard risk personal ever child world factor. Trouble trouble central state door."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
