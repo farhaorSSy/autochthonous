@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Hall",
+    "age": 28,
+    "address": {
+        "street": "Williams Motorway",
+        "city": "Lake Marcusville",
+        "state": "Iowa",
+        "zip": "17237"
+    },
+    "contact": {
+        "phone": "(628)402-8285",
+        "servicePhone": "800683802"
+    },
+    "birthday": "1997-18-08",
+    "ip": "216.113.158.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Including artist present now land represent. Pull trip past nothing particular. Design everybody data decade eight fill.\nOther what all learn. Question hotel eye tree.",
+        "bio": "Community major eight may know. Mind west authority trade main those. Both edge class ago these stop although. Gas list special politics political degree view."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
