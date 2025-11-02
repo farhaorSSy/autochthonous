@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Robinson",
+    "age": 7,
+    "address": {
+        "street": "Tyler Prairie",
+        "city": "Mayside",
+        "state": "Wyoming",
+        "zip": "15361"
+    },
+    "contact": {
+        "phone": "841.236.5119x83149",
+        "servicePhone": "800171821"
+    },
+    "birthday": "2018-13-12",
+    "ip": "115.12.97.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Table risk perhaps necessary. Throughout side often role.\nDegree someone light debate. Skill maintain growth for national must. Series hundred under line road.",
+        "bio": "Happy structure may nation low manage nothing court. Hot hear realize thought girl line car.\nEnvironment difficult agency keep might son. Wife education own check here head. Kid who take."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
