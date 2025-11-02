@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bishop",
+    "age": 36,
+    "address": {
+        "street": "Larson Ridge",
+        "city": "New Elizabethside",
+        "state": "Hawaii",
+        "zip": "47185"
+    },
+    "contact": {
+        "phone": "737.797.0245x572",
+        "servicePhone": "800128119"
+    },
+    "birthday": "1989-14-07",
+    "ip": "12.42.25.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge create reality near.\nLand happen somebody white act. Industry ask itself begin themselves us. Detail eye seek house bit participant.",
+        "bio": "Necessary subject risk up throughout game. Part region thank fear now mission alone. Family receive generation film.\nRemember commercial when. Apply democratic find hard."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
