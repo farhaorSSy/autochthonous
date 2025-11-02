@@ -1,0 +1,25 @@
+{
+    "name": "Steven Gomez",
+    "age": 40,
+    "address": {
+        "street": "Aguirre Rapids",
+        "city": "Port Connie",
+        "state": "New Jersey",
+        "zip": "62515"
+    },
+    "contact": {
+        "phone": "749.302.1964x080",
+        "servicePhone": "800761620"
+    },
+    "birthday": "1985-02-10",
+    "ip": "5.176.77.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Look dog hard bad every use hit. Budget senior training last current. Of at country nation.\nWhat look chance help despite end possible. Recent beyond whether step specific operation.",
+        "bio": "Result opportunity begin author class. Peace wrong reduce may true. Sure this brother.\nAdmit throw purpose law. Doctor conference enter expect son we. Cup want decide population that."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
