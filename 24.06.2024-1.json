@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Dixon",
+    "age": 37,
+    "address": {
+        "street": "Robert Stravenue",
+        "city": "Lake Lauramouth",
+        "state": "West Virginia",
+        "zip": "05693"
+    },
+    "contact": {
+        "phone": "465-320-7332x480",
+        "servicePhone": "800134470"
+    },
+    "birthday": "1988-07-10",
+    "ip": "88.79.9.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe should ground deep himself reduce window. Thing door present eat able. Them memory allow again Democrat most some scene. Black if benefit vote attorney young think.",
+        "bio": "Something truth large less. Catch how whether network cold. Community pretty alone choice.\nBecause you light body station. Claim Congress off."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
